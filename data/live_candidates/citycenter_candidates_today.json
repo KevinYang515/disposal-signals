@@ -1,8 +1,8 @@
 {
-  "trade_date": "2026-11-30",
-  "signal_date": "2026-11-27",
+  "trade_date": "2026-12-01",
+  "signal_date": "2026-11-30",
   "strategy": "CityCenterGA",
-  "generated_at": "2026-11-30T07:42:09.116413+08:00",
+  "generated_at": "2026-12-01T07:42:07.589871+08:00",
   "active": false,
   "candidates": []
 }

@@ -1,30 +1,79 @@
 {
-  "trade_date": "2026-11-30",
-  "signal_date": "2026-11-27",
+  "trade_date": "2026-12-01",
+  "signal_date": "2026-11-30",
   "strategy": "UniCenter",
-  "generated_at": "2026-11-30T07:47:08.616388+08:00",
+  "generated_at": "2026-12-01T07:47:07.550457+08:00",
   "active": true,
   "candidates": [
     {
-      "code": "3701",
-      "prev_close": 58.1,
-      "net_amt_wan": 2957.29,
-      "d0_turnover": 977706974.3000001,
-      "uc_influence_pct": 3.0247201643593713
+      "code": "2355",
+      "prev_close": 65.1,
+      "net_amt_wan": 5839.469999999999,
+      "d0_turnover": 3266830492.7999997,
+      "uc_influence_pct": 1.7875032123246135
     },
     {
       "code": "2413",
-      "prev_close": 54.0,
-      "net_amt_wan": 561.6,
-      "d0_turnover": 1102588146.0,
-      "uc_influence_pct": 0.5093470322870676
+      "prev_close": 59.4,
+      "net_amt_wan": 2500.74,
+      "d0_turnover": 2935644703.2,
+      "uc_influence_pct": 0.8518537673425083
     },
     {
-      "code": "6152",
-      "prev_close": 16.65,
-      "net_amt_wan": 146.51999999999998,
-      "d0_turnover": 243654684.74999997,
-      "uc_influence_pct": 0.6013428395613888
+      "code": "7769",
+      "prev_close": 3360.0,
+      "net_amt_wan": 2016.0,
+      "d0_turnover": 5267498880.0,
+      "uc_influence_pct": 0.3827243338682969
+    },
+    {
+      "code": "2367",
+      "prev_close": 37.5,
+      "net_amt_wan": 521.25,
+      "d0_turnover": 580955737.5,
+      "uc_influence_pct": 0.8972284226730785
+    },
+    {
+      "code": "6957",
+      "prev_close": 432.0,
+      "net_amt_wan": 216.0,
+      "d0_turnover": 276577200.0,
+      "uc_influence_pct": 0.7809754383224647
+    },
+    {
+      "code": "7734",
+      "prev_close": 1605.0,
+      "net_amt_wan": 160.5,
+      "d0_turnover": 247653105.0,
+      "uc_influence_pct": 0.6480839398318871
+    },
+    {
+      "code": "7828",
+      "prev_close": 1340.0,
+      "net_amt_wan": 134.0,
+      "d0_turnover": 114693280.0,
+      "uc_influence_pct": 1.1683334891111319
+    },
+    {
+      "code": "8182",
+      "prev_close": 29.15,
+      "net_amt_wan": 125.345,
+      "d0_turnover": 37077867.199999996,
+      "uc_influence_pct": 3.3805881908978845
+    },
+    {
+      "code": "3162",
+      "prev_close": 53.1,
+      "net_amt_wan": 63.720000000000006,
+      "d0_turnover": 45863478.9,
+      "uc_influence_pct": 1.389340746238071
+    },
+    {
+      "code": "6234",
+      "prev_close": 44.05,
+      "net_amt_wan": 61.669999999999995,
+      "d0_turnover": 75657416.75,
+      "uc_influence_pct": 0.8151216714652102
     }
   ]
 }
