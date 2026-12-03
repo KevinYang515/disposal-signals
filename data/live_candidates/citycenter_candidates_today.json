@@ -1,37 +1,79 @@
 {
-  "trade_date": "2026-12-03",
-  "signal_date": "2026-12-02",
+  "trade_date": "2026-12-04",
+  "signal_date": "2026-12-03",
   "strategy": "CityCenterGA",
-  "generated_at": "2026-12-03T07:42:08.973811+08:00",
+  "generated_at": "2026-12-04T07:42:08.741367+08:00",
   "active": true,
   "candidates": [
     {
-      "code": "4533",
-      "prev_close": 33.55,
-      "net_amt_wan": 3938.7699999999995,
-      "d0_turnover": 453926836.54999995,
-      "cz_influence_pct": 8.677103186795488
+      "code": "3265",
+      "prev_close": 143.0,
+      "net_amt_wan": 11053.9,
+      "d0_turnover": 342068441.0,
+      "cz_influence_pct": 32.31487817959798
     },
     {
-      "code": "8415",
-      "prev_close": 49.7,
-      "net_amt_wan": 3210.62,
-      "d0_turnover": 556793871.2,
-      "cz_influence_pct": 5.7662631829629944
+      "code": "4577",
+      "prev_close": 94.1,
+      "net_amt_wan": 1731.4399999999998,
+      "d0_turnover": 58725175.199999996,
+      "cz_influence_pct": 29.483777512851084
     },
     {
-      "code": "4526",
-      "prev_close": 42.65,
-      "net_amt_wan": 5557.295,
-      "d0_turnover": 1211926662.1499999,
-      "cz_influence_pct": 4.585504365537405
+      "code": "3234",
+      "prev_close": 135.0,
+      "net_amt_wan": 6966.0,
+      "d0_turnover": 272863890.0,
+      "cz_influence_pct": 25.52921165200716
     },
     {
-      "code": "5457",
-      "prev_close": 32.7,
-      "net_amt_wan": 1088.91,
-      "d0_turnover": 471674381.1,
-      "cz_influence_pct": 2.30860535070939
+      "code": "4542",
+      "prev_close": 193.0,
+      "net_amt_wan": 1910.7,
+      "d0_turnover": 104183137.0,
+      "cz_influence_pct": 18.339820195661797
+    },
+    {
+      "code": "7765",
+      "prev_close": 369.0,
+      "net_amt_wan": 6457.5,
+      "d0_turnover": 1063309293.0,
+      "cz_influence_pct": 6.073021314222634
+    },
+    {
+      "code": "6538",
+      "prev_close": 250.0,
+      "net_amt_wan": 5825.0,
+      "d0_turnover": 1033623250.0,
+      "cz_influence_pct": 5.635515648472497
+    },
+    {
+      "code": "4979",
+      "prev_close": 334.0,
+      "net_amt_wan": 9585.8,
+      "d0_turnover": 2421565464.0,
+      "cz_influence_pct": 3.958513673285522
+    },
+    {
+      "code": "6173",
+      "prev_close": 193.5,
+      "net_amt_wan": 4992.3,
+      "d0_turnover": 1267151197.5,
+      "cz_influence_pct": 3.9397824110094017
+    },
+    {
+      "code": "2355",
+      "prev_close": 76.7,
+      "net_amt_wan": 22196.980000000003,
+      "d0_turnover": 6458894728.0,
+      "cz_influence_pct": 3.4366530087220215
+    },
+    {
+      "code": "2316",
+      "prev_close": 134.5,
+      "net_amt_wan": 2582.4,
+      "d0_turnover": 850572216.5,
+      "cz_influence_pct": 3.036073774695179
     }
   ]
 }
