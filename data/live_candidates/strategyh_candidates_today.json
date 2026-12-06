@@ -1,8 +1,8 @@
 {
-  "trade_date": "2026-12-04",
-  "signal_date": "2026-12-03",
+  "trade_date": "2026-12-07",
+  "signal_date": "2026-12-04",
   "strategy": "StrategyH",
-  "generated_at": "2026-12-04T07:35:12.553218+08:00",
+  "generated_at": "2026-12-07T07:35:08.702152+08:00",
   "candidate_count_before_daily_gate": 0,
   "min_candidate_count": 4,
   "active": false,

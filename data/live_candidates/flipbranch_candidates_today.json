@@ -1,44 +1,16 @@
 {
-  "trade_date": "2026-12-04",
-  "signal_date": "2026-12-03",
+  "trade_date": "2026-12-07",
+  "signal_date": "2026-12-04",
   "strategy": "FlipBranch",
-  "generated_at": "2026-12-04T07:35:12.568881+08:00",
+  "generated_at": "2026-12-07T07:35:08.719360+08:00",
   "candidate_count_before_daily_gate": null,
   "min_candidate_count": null,
   "active": true,
   "candidates": [
     {
-      "code": "2355",
-      "prev_close": 76.7,
-      "ranking_value": 8058000.0,
-      "ranking_field": "dominant_net_shares",
-      "dominant_broker": "富邦證券"
-    },
-    {
-      "code": "2468",
-      "prev_close": 75.7,
-      "ranking_value": 4595000.0,
-      "ranking_field": "dominant_net_shares",
-      "dominant_broker": "元大證券"
-    },
-    {
-      "code": "6213",
-      "prev_close": 567.0,
-      "ranking_value": 3648000.0,
-      "ranking_field": "dominant_net_shares",
-      "dominant_broker": "元大證券"
-    },
-    {
-      "code": "2492",
-      "prev_close": 270.5,
-      "ranking_value": 1499000.0,
-      "ranking_field": "dominant_net_shares",
-      "dominant_broker": "富邦證券"
-    },
-    {
-      "code": "2308",
-      "prev_close": 1235.0,
-      "ranking_value": 1389000.0,
+      "code": "6919",
+      "prev_close": 75.9,
+      "ranking_value": 1236000.0,
       "ranking_field": "dominant_net_shares",
       "dominant_broker": "富邦證券"
     }
