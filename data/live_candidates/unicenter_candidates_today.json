@@ -1,23 +1,8 @@
 {
-  "trade_date": "2026-12-07",
-  "signal_date": "2026-12-04",
+  "trade_date": "2026-12-08",
+  "signal_date": "2026-12-07",
   "strategy": "UniCenter",
-  "generated_at": "2026-12-07T07:47:06.976248+08:00",
-  "active": true,
-  "candidates": [
-    {
-      "code": "6690",
-      "prev_close": 280.5,
-      "net_amt_wan": 6283.2,
-      "d0_turnover": 138779619.0,
-      "uc_influence_pct": 45.27465953051795
-    },
-    {
-      "code": "6245",
-      "prev_close": 97.4,
-      "net_amt_wan": 711.0200000000001,
-      "d0_turnover": 180871800.0,
-      "uc_influence_pct": 3.931071620893915
-    }
-  ]
+  "generated_at": "2026-12-08T07:47:07.080017+08:00",
+  "active": false,
+  "candidates": []
 }
