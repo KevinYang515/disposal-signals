@@ -1,21 +1,27 @@
 {
-  "trade_date": "2026-12-08",
-  "signal_date": "2026-12-07",
+  "trade_date": "2026-12-09",
+  "signal_date": "2026-12-08",
   "strategy": "FubonBare",
-  "generated_at": "2026-12-08T07:30:26.849918+08:00",
+  "generated_at": "2026-12-09T07:30:28.238584+08:00",
   "active": true,
   "candidates": [
     {
-      "code": "3529",
-      "prev_close": 2850.0,
-      "net_amt_wan": 61560.0,
-      "influence_pct": 14.587310795487928
+      "code": "6140",
+      "prev_close": 41.5,
+      "net_amt_wan": 10018.1,
+      "influence_pct": 13.402216686051013
     },
     {
-      "code": "6245",
-      "prev_close": 107.0,
-      "net_amt_wan": 26503.9,
-      "influence_pct": 13.0631418337844
+      "code": "1477",
+      "prev_close": 274.0,
+      "net_amt_wan": 5343.0,
+      "influence_pct": 4.988532677031779
+    },
+    {
+      "code": "1476",
+      "prev_close": 401.5,
+      "net_amt_wan": 8351.2,
+      "influence_pct": 4.967447678077094
     }
   ]
 }

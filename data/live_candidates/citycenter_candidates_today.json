@@ -1,16 +1,37 @@
 {
-  "trade_date": "2026-12-08",
-  "signal_date": "2026-12-07",
+  "trade_date": "2026-12-09",
+  "signal_date": "2026-12-08",
   "strategy": "CityCenterGA",
-  "generated_at": "2026-12-08T07:42:07.906391+08:00",
+  "generated_at": "2026-12-09T07:42:08.161631+08:00",
   "active": true,
   "candidates": [
     {
-      "code": "2497",
-      "prev_close": 36.05,
-      "net_amt_wan": 1582.5949999999998,
-      "d0_turnover": 38123920.449999996,
-      "cz_influence_pct": 41.51186397725263
+      "code": "4541",
+      "prev_close": 46.1,
+      "net_amt_wan": 1950.03,
+      "d0_turnover": 25147688.3,
+      "cz_influence_pct": 77.54311158692069
+    },
+    {
+      "code": "6590",
+      "prev_close": 128.0,
+      "net_amt_wan": 2470.4,
+      "d0_turnover": 186292608.0,
+      "cz_influence_pct": 13.260858960115046
+    },
+    {
+      "code": "8234",
+      "prev_close": 63.6,
+      "net_amt_wan": 1952.52,
+      "d0_turnover": 259618125.6,
+      "cz_influence_pct": 7.520738374824782
+    },
+    {
+      "code": "4903",
+      "prev_close": 45.4,
+      "net_amt_wan": 2115.64,
+      "d0_turnover": 320075493.4,
+      "cz_influence_pct": 6.609815632951549
     }
   ]
 }
