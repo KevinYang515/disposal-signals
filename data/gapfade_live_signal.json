@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-15",
-  "generated_at": "2026-12-15T09:00:09.371361",
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T09:00:10.054382",
   "n_candidates_pool": 59,
-  "n_signal": 4,
+  "n_signal": 3,
   "min_candidates_required": 7,
   "triggered": false,
   "picks": []
