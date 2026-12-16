@@ -1,32 +1,39 @@
 {
-  "trade_date": "2026-12-09",
-  "signal_date": "2026-12-08",
+  "trade_date": "2026-12-17",
+  "signal_date": "2026-12-16",
   "strategy": "FlipBranch",
-  "generated_at": "2026-12-09T07:35:08.769517+08:00",
+  "generated_at": "2026-12-17T07:35:08.334950+08:00",
   "candidate_count_before_daily_gate": null,
   "min_candidate_count": null,
   "active": true,
   "candidates": [
     {
-      "code": "6919",
-      "prev_close": 75.9,
-      "ranking_value": 2001000.0,
+      "code": "2344",
+      "prev_close": 102.5,
+      "ranking_value": 2702000.0,
       "ranking_field": "dominant_net_shares",
-      "dominant_broker": "統一"
+      "dominant_broker": "元大證券"
     },
     {
-      "code": "3701",
-      "prev_close": 64.1,
-      "ranking_value": 1284000.0,
+      "code": "3035",
+      "prev_close": 185.0,
+      "ranking_value": 1925000.0,
       "ranking_field": "dominant_net_shares",
       "dominant_broker": "港商野村"
     },
     {
-      "code": "3051",
-      "prev_close": 22.4,
-      "ranking_value": 593000.0,
+      "code": "8926",
+      "prev_close": 51.9,
+      "ranking_value": 1294000.0,
       "ranking_field": "dominant_net_shares",
-      "dominant_broker": "統一"
+      "dominant_broker": "第一金"
+    },
+    {
+      "code": "3006",
+      "prev_close": 184.5,
+      "ranking_value": 624000.0,
+      "ranking_field": "dominant_net_shares",
+      "dominant_broker": "台灣摩根士丹利"
     }
   ]
 }
