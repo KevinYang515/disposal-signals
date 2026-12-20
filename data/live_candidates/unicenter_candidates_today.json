@@ -1,121 +1,37 @@
 {
-  "trade_date": "2026-12-18",
-  "signal_date": "2026-12-17",
+  "trade_date": "2026-12-21",
+  "signal_date": "2026-12-18",
   "strategy": "UniCenter",
-  "generated_at": "2026-12-18T07:47:07.585376+08:00",
+  "generated_at": "2026-12-21T07:47:07.701437+08:00",
   "active": true,
   "candidates": [
     {
-      "code": "1303",
-      "prev_close": 215.5,
-      "net_amt_wan": 20838.85,
-      "d0_turnover": 15771881683.0,
-      "uc_influence_pct": 1.321265935088869
+      "code": "2359",
+      "prev_close": 116.0,
+      "net_amt_wan": 730.8,
+      "d0_turnover": 1838663800.0,
+      "uc_influence_pct": 0.3974625486181867
     },
     {
-      "code": "1802",
-      "prev_close": 58.6,
-      "net_amt_wan": 19595.84,
-      "d0_turnover": 3325524157.4,
-      "uc_influence_pct": 5.892556803833489
+      "code": "4566",
+      "prev_close": 75.9,
+      "net_amt_wan": 265.65,
+      "d0_turnover": 368755823.70000005,
+      "uc_influence_pct": 0.7203954023953764
     },
     {
-      "code": "3105",
-      "prev_close": 585.0,
-      "net_amt_wan": 18076.5,
-      "d0_turnover": 13085154810.0,
-      "uc_influence_pct": 1.3814509849119623
+      "code": "4577",
+      "prev_close": 106.0,
+      "net_amt_wan": 201.4,
+      "d0_turnover": 216149582.0,
+      "uc_influence_pct": 0.9317621534886892
     },
     {
-      "code": "3189",
-      "prev_close": 446.5,
-      "net_amt_wan": 17279.55,
-      "d0_turnover": 11775822669.5,
-      "uc_influence_pct": 1.4673751877017427
-    },
-    {
-      "code": "2368",
-      "prev_close": 718.0,
-      "net_amt_wan": 12062.4,
-      "d0_turnover": 11025115452.0,
-      "uc_influence_pct": 1.0940837810285091
-    },
-    {
-      "code": "2492",
-      "prev_close": 240.5,
-      "net_amt_wan": 11544.0,
-      "d0_turnover": 4904365706.5,
-      "uc_influence_pct": 2.353821205604664
-    },
-    {
-      "code": "7765",
-      "prev_close": 507.0,
-      "net_amt_wan": 8112.0,
-      "d0_turnover": 8104608954.0,
-      "uc_influence_pct": 1.0009119559058246
-    },
-    {
-      "code": "1815",
-      "prev_close": 106.5,
-      "net_amt_wan": 6709.5,
-      "d0_turnover": 2527851837.0,
-      "uc_influence_pct": 2.6542299282709108
-    },
-    {
-      "code": "6426",
-      "prev_close": 240.5,
-      "net_amt_wan": 481.0,
-      "d0_turnover": 242508175.0,
-      "uc_influence_pct": 1.983438290276194
-    },
-    {
-      "code": "7767",
-      "prev_close": 100.0,
-      "net_amt_wan": 400.0,
-      "d0_turnover": 136203300.0,
-      "uc_influence_pct": 2.9367864067904375
-    },
-    {
-      "code": "6834",
-      "prev_close": 100.5,
-      "net_amt_wan": 291.45,
-      "d0_turnover": 378843091.5,
-      "uc_influence_pct": 0.7693158633196298
-    },
-    {
-      "code": "2465",
-      "prev_close": 102.5,
-      "net_amt_wan": 225.5,
-      "d0_turnover": 204517020.0,
-      "uc_influence_pct": 1.102597720228859
-    },
-    {
-      "code": "2365",
-      "prev_close": 23.1,
-      "net_amt_wan": 196.35000000000002,
-      "d0_turnover": 59404052.400000006,
-      "uc_influence_pct": 3.3053300585937806
-    },
-    {
-      "code": "4526",
-      "prev_close": 36.5,
-      "net_amt_wan": 164.25,
-      "d0_turnover": 266004919.0,
-      "uc_influence_pct": 0.6174697844591363
-    },
-    {
-      "code": "4540",
-      "prev_close": 57.4,
-      "net_amt_wan": 126.28,
-      "d0_turnover": 225288800.79999998,
-      "uc_influence_pct": 0.5605249775025657
-    },
-    {
-      "code": "5340",
-      "prev_close": 70.6,
-      "net_amt_wan": 120.01999999999998,
-      "d0_turnover": 309362704.79999995,
-      "uc_influence_pct": 0.3879588526276681
+      "code": "4198",
+      "prev_close": 84.2,
+      "net_amt_wan": 25.26,
+      "d0_turnover": 20257930.6,
+      "uc_influence_pct": 1.2469190707959086
     }
   ]
 }
