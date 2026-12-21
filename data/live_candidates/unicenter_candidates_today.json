@@ -1,37 +1,30 @@
 {
-  "trade_date": "2026-12-21",
-  "signal_date": "2026-12-18",
+  "trade_date": "2026-12-22",
+  "signal_date": "2026-12-21",
   "strategy": "UniCenter",
-  "generated_at": "2026-12-21T07:47:07.701437+08:00",
+  "generated_at": "2026-12-22T07:47:07.744930+08:00",
   "active": true,
   "candidates": [
     {
-      "code": "2359",
-      "prev_close": 116.0,
-      "net_amt_wan": 730.8,
-      "d0_turnover": 1838663800.0,
-      "uc_influence_pct": 0.3974625486181867
+      "code": "3704",
+      "prev_close": 50.8,
+      "net_amt_wan": 746.76,
+      "d0_turnover": 1059515788.0,
+      "uc_influence_pct": 0.7048125270597666
     },
     {
-      "code": "4566",
-      "prev_close": 75.9,
-      "net_amt_wan": 265.65,
-      "d0_turnover": 368755823.70000005,
-      "uc_influence_pct": 0.7203954023953764
-    },
-    {
-      "code": "4577",
-      "prev_close": 106.0,
-      "net_amt_wan": 201.4,
-      "d0_turnover": 216149582.0,
-      "uc_influence_pct": 0.9317621534886892
+      "code": "6426",
+      "prev_close": 270.0,
+      "net_amt_wan": 324.0,
+      "d0_turnover": 439490880.0,
+      "uc_influence_pct": 0.7372166630624963
     },
     {
       "code": "4198",
-      "prev_close": 84.2,
-      "net_amt_wan": 25.26,
-      "d0_turnover": 20257930.6,
-      "uc_influence_pct": 1.2469190707959086
+      "prev_close": 92.6,
+      "net_amt_wan": 46.3,
+      "d0_turnover": 35933893.0,
+      "uc_influence_pct": 1.288477148857765
     }
   ]
 }

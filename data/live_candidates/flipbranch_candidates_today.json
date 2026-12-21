@@ -1,18 +1,32 @@
 {
-  "trade_date": "2026-12-21",
-  "signal_date": "2026-12-18",
+  "trade_date": "2026-12-22",
+  "signal_date": "2026-12-21",
   "strategy": "FlipBranch",
-  "generated_at": "2026-12-21T07:35:09.878302+08:00",
+  "generated_at": "2026-12-22T07:35:12.802324+08:00",
   "candidate_count_before_daily_gate": null,
   "min_candidate_count": null,
   "active": true,
   "candidates": [
     {
-      "code": "2359",
-      "prev_close": 116.0,
-      "ranking_value": 1614000.0,
+      "code": "6285",
+      "prev_close": 277.0,
+      "ranking_value": 6539000.0,
+      "ranking_field": "dominant_net_shares",
+      "dominant_broker": "港商野村"
+    },
+    {
+      "code": "5388",
+      "prev_close": 84.8,
+      "ranking_value": 5129000.0,
       "ranking_field": "dominant_net_shares",
       "dominant_broker": "元大證券"
+    },
+    {
+      "code": "2049",
+      "prev_close": 382.5,
+      "ranking_value": 855000.0,
+      "ranking_field": "dominant_net_shares",
+      "dominant_broker": "港商野村"
     }
   ]
 }

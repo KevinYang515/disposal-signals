@@ -1,33 +1,81 @@
 {
-  "trade_date": "2026-12-21",
-  "signal_date": "2026-12-18",
+  "trade_date": "2026-12-22",
+  "signal_date": "2026-12-21",
   "strategy": "FubonBare",
-  "generated_at": "2026-12-21T07:30:30.524612+08:00",
+  "generated_at": "2026-12-22T07:30:31.961395+08:00",
   "active": true,
   "candidates": [
     {
-      "code": "8234",
-      "prev_close": 78.4,
-      "net_amt_wan": 15899.52,
-      "influence_pct": 24.03081990377651
+      "code": "4979",
+      "prev_close": 297.0,
+      "net_amt_wan": 49420.8,
+      "influence_pct": 32.81919803870228
     },
     {
-      "code": "2464",
-      "prev_close": 198.5,
-      "net_amt_wan": 85037.4,
-      "influence_pct": 9.995585001774444
+      "code": "6526",
+      "prev_close": 841.0,
+      "net_amt_wan": 52142.0,
+      "influence_pct": 31.621746881178165
     },
     {
-      "code": "2359",
-      "prev_close": 116.0,
-      "net_amt_wan": 17840.8,
-      "influence_pct": 9.987640871036934
+      "code": "6245",
+      "prev_close": 154.0,
+      "net_amt_wan": 6160.0,
+      "influence_pct": 19.8429037311604
     },
     {
-      "code": "6166",
-      "prev_close": 127.0,
-      "net_amt_wan": 2781.3,
-      "influence_pct": 4.18192622547162
+      "code": "4919",
+      "prev_close": 112.5,
+      "net_amt_wan": 18922.5,
+      "influence_pct": 18.14088048159515
+    },
+    {
+      "code": "3450",
+      "prev_close": 287.0,
+      "net_amt_wan": 28642.6,
+      "influence_pct": 18.072872150589532
+    },
+    {
+      "code": "2485",
+      "prev_close": 34.0,
+      "net_amt_wan": 3328.6,
+      "influence_pct": 13.958685461366091
+    },
+    {
+      "code": "3163",
+      "prev_close": 379.5,
+      "net_amt_wan": 20720.7,
+      "influence_pct": 13.567856309877936
+    },
+    {
+      "code": "6214",
+      "prev_close": 211.0,
+      "net_amt_wan": 7891.4,
+      "influence_pct": 12.772827714909333
+    },
+    {
+      "code": "2395",
+      "prev_close": 853.0,
+      "net_amt_wan": 54080.2,
+      "influence_pct": 5.802978145959107
+    },
+    {
+      "code": "3529",
+      "prev_close": 3815.0,
+      "net_amt_wan": 31664.5,
+      "influence_pct": 4.435382527779811
+    },
+    {
+      "code": "2379",
+      "prev_close": 773.0,
+      "net_amt_wan": 28678.3,
+      "influence_pct": 3.989300966424883
+    },
+    {
+      "code": "2316",
+      "prev_close": 133.0,
+      "net_amt_wan": 1742.3,
+      "influence_pct": 3.7036330040019987
     }
   ]
 }
