@@ -1,9 +1,60 @@
 {
-  "date": "2026-12-18",
-  "generated_at": "2026-12-18T09:00:09.413316",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T09:00:10.530572",
   "n_candidates_pool": 59,
-  "n_signal": 5,
+  "n_signal": 7,
   "min_candidates_required": 7,
-  "triggered": false,
-  "picks": []
+  "triggered": true,
+  "picks": [
+    {
+      "code": "6141",
+      "gap_pct": 8.65,
+      "open_px": 37.05,
+      "prev_close": 34.1,
+      "mktcap_e8": 38.7,
+      "industry": "電子零組件業",
+      "pred_score": 2.7412,
+      "weight": 0.3234
+    },
+    {
+      "code": "6163",
+      "gap_pct": 6.89,
+      "open_px": 43.45,
+      "prev_close": 40.65,
+      "mktcap_e8": 60.5,
+      "industry": "資訊服務業",
+      "pred_score": 1.592,
+      "weight": 0.2458
+    },
+    {
+      "code": "4903",
+      "gap_pct": 3.66,
+      "open_px": 39.7,
+      "prev_close": 38.3,
+      "mktcap_e8": 40.3,
+      "industry": "通信網路業",
+      "pred_score": 1.2259,
+      "weight": 0.2211
+    },
+    {
+      "code": "6658",
+      "gap_pct": 5.23,
+      "open_px": 161.0,
+      "prev_close": 153.0,
+      "mktcap_e8": 55.6,
+      "industry": "其他電子業",
+      "pred_score": 1.0453,
+      "weight": 0.2089
+    },
+    {
+      "code": "6199",
+      "gap_pct": 93.75,
+      "open_px": 186.0,
+      "prev_close": 96.0,
+      "mktcap_e8": 59.3,
+      "industry": "其他",
+      "pred_score": -2.0397,
+      "weight": 0.0007
+    }
+  ]
 }
