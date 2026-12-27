@@ -1,8 +1,8 @@
 {
-  "trade_date": "2026-12-25",
+  "trade_date": "2026-12-28",
   "signal_date": "2026-12-24",
   "strategy": "UniCenter",
-  "generated_at": "2026-12-25T07:47:07.959879+08:00",
+  "generated_at": "2026-12-28T07:47:09.892147+08:00",
   "active": true,
   "candidates": [
     {
