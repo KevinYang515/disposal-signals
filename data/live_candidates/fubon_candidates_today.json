@@ -1,21 +1,111 @@
 {
-  "trade_date": "2026-12-29",
-  "signal_date": "2026-12-28",
+  "trade_date": "2026-12-30",
+  "signal_date": "2026-12-29",
   "strategy": "FubonBare",
-  "generated_at": "2026-12-29T07:30:35.471855+08:00",
+  "generated_at": "2026-12-30T07:30:38.817306+08:00",
   "active": true,
   "candidates": [
     {
-      "code": "1536",
-      "prev_close": 46.35,
-      "net_amt_wan": 2368.485,
-      "influence_pct": 10.460772173910094
+      "code": "6182",
+      "prev_close": 60.8,
+      "net_amt_wan": 22459.52,
+      "influence_pct": 64.10147863380845
     },
     {
-      "code": "8099",
-      "prev_close": 178.0,
-      "net_amt_wan": 1726.6,
-      "influence_pct": 3.4654446983337515
+      "code": "3532",
+      "prev_close": 202.0,
+      "net_amt_wan": 8080.0,
+      "influence_pct": 19.807194756107943
+    },
+    {
+      "code": "3691",
+      "prev_close": 128.0,
+      "net_amt_wan": 2854.4,
+      "influence_pct": 13.318351991491859
+    },
+    {
+      "code": "3189",
+      "prev_close": 391.5,
+      "net_amt_wan": 116275.5,
+      "influence_pct": 10.648550154351291
+    },
+    {
+      "code": "4979",
+      "prev_close": 294.5,
+      "net_amt_wan": 25916.0,
+      "influence_pct": 8.960301565774182
+    },
+    {
+      "code": "8046",
+      "prev_close": 498.5,
+      "net_amt_wan": 51245.8,
+      "influence_pct": 8.384580445920555
+    },
+    {
+      "code": "2033",
+      "prev_close": 85.9,
+      "net_amt_wan": 1726.59,
+      "influence_pct": 8.372436530177252
+    },
+    {
+      "code": "7765",
+      "prev_close": 707.0,
+      "net_amt_wan": 66740.8,
+      "influence_pct": 6.921195787712674
+    },
+    {
+      "code": "5483",
+      "prev_close": 163.0,
+      "net_amt_wan": 15908.8,
+      "influence_pct": 6.889078015104768
+    },
+    {
+      "code": "7767",
+      "prev_close": 85.5,
+      "net_amt_wan": 2770.2,
+      "influence_pct": 5.82543050871452
+    },
+    {
+      "code": "2059",
+      "prev_close": 6455.0,
+      "net_amt_wan": 10328.0,
+      "influence_pct": 5.286759074383083
+    },
+    {
+      "code": "3163",
+      "prev_close": 355.0,
+      "net_amt_wan": 7916.5,
+      "influence_pct": 5.064494567843534
+    },
+    {
+      "code": "2455",
+      "prev_close": 284.0,
+      "net_amt_wan": 11189.6,
+      "influence_pct": 4.993339824651306
+    },
+    {
+      "code": "3374",
+      "prev_close": 266.0,
+      "net_amt_wan": 6756.4,
+      "influence_pct": 4.672163820120686
+    },
+    {
+      "code": "6690",
+      "prev_close": 372.0,
+      "net_amt_wan": 10564.8,
+      "influence_pct": 3.89815860080007
+    },
+    {
+      "code": "3037",
+      "prev_close": 608.0,
+      "net_amt_wan": 33622.4,
+      "influence_pct": 3.30883572916343
+    },
+    {
+      "code": "1519",
+      "prev_close": 671.0,
+      "net_amt_wan": 8655.9,
+      "influence_pct": 2.9037326616697556
     }
   ]
 }
